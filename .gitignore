@@ -1,0 +1,6 @@
+*.wav
+*.ogg
+*.txt
+*.pyc
+__pycache__/
+*.log
